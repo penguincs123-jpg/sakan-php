@@ -1,0 +1,6 @@
+# ignore uploaded images to keep the repository clean
+/uploads/img_*
+
+# database config or local files (if any)
+.DS_Store
+Thumbs.db
